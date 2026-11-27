@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="sk" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CAFFE pizzeria Vanessa, pizza v Čadci</title>
+    <meta
+      name="description"
+      content="Pizza z čerstvých surovín v Čadci od roku 2001. Moyzesova 53, v Tempe. Každý deň 8:00 až 20:00, donáška po Čadci aj okolí."
+    />
+    <meta name="theme-color" content="#17120e" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23c8341f'/%3E%3Ccircle cx='32' cy='32' r='24' fill='%23e9c58a'/%3E%3Ccircle cx='32' cy='32' r='20' fill='%23d6402b'/%3E%3Ccircle cx='24' cy='26' r='5' fill='%23f3ece0'/%3E%3Ccircle cx='38' cy='35' r='5' fill='%23f3ece0'/%3E%3Ccircle cx='27' cy='40' r='3' fill='%2373a04e'/%3E%3C/svg%3E"
+    />
+    <!-- DEPLOY STEP: pri nasadení doplniť og:image a og:url absolútnymi adresami -->
+    <meta property="og:title" content="CAFFE pizzeria Vanessa, Čadca" />
+    <meta
+      property="og:description"
+      content="Pizza z čerstvých surovín v Čadci od roku 2001."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Preskočiť na obsah</a>
+    <div class="env" aria-hidden="true"></div>
+
+    <nav class="nav" aria-label="Hlavná navigácia">
+      <a class="logo" href="#top" aria-label="CAFFE pizzeria Vanessa, hore"
+        ><small>CAFFE pizzeria</small><b>Vanessa</b></a
+      >
+      <ul>
+        <li><a href="menu/#jedalny">Lístok</a></li>
+        <li><a href="#interier">Interiér</a></li>
+        <li><a href="#denne-menu">Denné menu</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+      <a class="btn btn-primary" href="tel:+421904150000">0904 150 000</a>
+    </nav>
+
+    <main id="main" tabindex="-1">
+      <section class="hero" id="top" aria-label="Úvod">
+        <div class="stage">
+          <div class="static-bg" aria-hidden="true"></div>
+          <div class="poster" aria-hidden="true"></div>
+          <video
+            id="hero-video"
+            preload="auto"
+            muted
+            playsinline
+            aria-hidden="true"
+            tabindex="-1"
+          ></video>
+          <div class="scrim" aria-hidden="true"></div>
+          <canvas id="flour" aria-hidden="true"></canvas>
+
+          <div class="band L" data-a="0" data-b="0.26" data-fx="drift">
+            <p class="eyebrow">Čadca · od roku 2001</p>
+            <h1 data-split>Všetko padá na svoje miesto.</h1>
+            <p class="sub">
+              Pizza z čerstvých surovín, pečená v Čadci od decembra 2001.
+            </p>
+          </div>
+          <div class="band R" data-a="0.28" data-b="0.52" data-fx="punch">
+            <p class="eyebrow">Suroviny</p>
+            <h2 data-split>Paradajky, mozzarella, bazalka.</h2>
+            <p class="sub">
+              Nič zložité. Čerstvé suroviny, ktoré dopadnú tam, kam patria.
+            </p>
+          </div>
+          <div class="band L" data-a="0.54" data-b="0.78" data-fx="blur">
+            <p class="eyebrow">Pec</p>
+            <h2 data-blur>Potom už len čaká na teba.</h2>
+            <p class="sub">Pri stole u nás, alebo dovezená až domov.</p>
+          </div>
+          <div
+            class="band R band-final"
+            data-a="0.82"
+            data-b="1"
+            data-fx="rise"
+          >
+            <p class="eyebrow">CAFFE pizzeria Vanessa</p>
+            <h2 data-split>Sadni si, alebo si zavolaj.</h2>
+            <p class="sub">
+              Moyzesova 53, Čadca, v priestoroch supermarketu Tempo. Každý deň
+              8:00 až 20:00.
+            </p>
+            <div class="band-actions">
+              <a class="btn btn-primary" href="tel:+421904150000"
+                >Zavolať 0904 150 000</a
+              >
+              <a class="btn btn-ghost" href="#listok">Pozrieť lístok</a>
+            </div>
+          </div>
+          <div class="cue" aria-hidden="true">Scrolluj</div>
+        </div>
+      </section>
+
+      <div class="below">
+        <svg id="trail" aria-hidden="true" preserveAspectRatio="none">
+          <path class="base" d="M12 0V1000" />
+          <path class="done" d="M12 0V1000" />
+          <circle cx="12" cy="0" r="5" />
+        </svg>
+
+        <section class="menu" id="listok" aria-labelledby="menu-h">
+          <div class="wrap">
+            <div class="reveal">
+              <p class="label">Z lístka</p>
+              <h2 class="h" id="menu-h">
+                Celý lístok má 187 jedál. Začnite týmito.
+              </h2>
+              <p class="lede">
+                Pizze, cestoviny a ďalšie jedlá z čerstvých surovín. Hmotnosti,
+                zloženie aj alergény nájdete v celom jedálnom lístku.
+              </p>
+              <p class="pasta">
+                Cestoviny: Penne arrabbiata · Spaghetti carbonara
+              </p>
+              <a class="btn btn-primary" href="menu/#jedalny"
+                >Celý jedálny lístok</a
+              >
+            </div>
+            <div class="pizzas reveal">
+              <figure class="pz">
+                <img
+                  src="assets/img/pizza-margherita.webp"
+                  width="720"
+                  height="720"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Pizza Margherita s paradajkovým základom, mozzarellou a bazalkou"
+                />
+                <figcaption>Margherita</figcaption>
+              </figure>
+              <figure class="pz">
+                <img
+                  src="assets/img/pizza-carnivore.webp"
+                  width="720"
+                  height="720"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Pizza Carnivore so salámou a mäsom"
+                />
+                <figcaption>Carnivore</figcaption>
+              </figure>
+              <figure class="pz">
+                <img
+                  src="assets/img/pizza-quattro-formaggi.webp"
+                  width="720"
+                  height="720"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Pizza Quattro formaggi so štyrmi druhmi syra"
+                />
+                <figcaption>Quattro formaggi</figcaption>
+              </figure>
+              <figure class="pz">
+                <img
+                  src="assets/img/pizza-vegetarian.webp"
+                  width="720"
+                  height="720"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Vegetariánska pizza so zeleninou"
+                />
+                <figcaption>Vegetarian</figcaption>
+              </figure>
+            </div>
+          </div>
+        </section>
+
+        <section class="bake" id="pec" aria-labelledby="bake-h">
+          <div class="wrap" id="bakeWrap">
+            <div class="oven reveal" aria-hidden="true">
+              <div class="heat"></div>
+              <img
+                src="assets/img/pizza-margherita.webp"
+                width="720"
+                height="720"
+                loading="lazy"
+                decoding="async"
+                alt=""
+              />
+              <div class="steam"><i></i><i></i><i></i></div>
+            </div>
+            <div class="reveal">
+              <p class="label">Čerstvé, kým čakáš</p>
+              <h2 class="h" id="bake-h">Podrž a upeč.</h2>
+              <p class="lede">
+                Podrž tlačidlo a pozeraj, ako sa pizza dopeká. Keď je hotová,
+                odomkne sa to dôležité.
+              </p>
+              <button
+                class="hold"
+                id="bake"
+                type="button"
+                aria-describedby="bakeStatus"
+              >
+                <svg class="ring" viewBox="0 0 48 48" aria-hidden="true">
+                  <circle class="bg" cx="24" cy="24" r="20" />
+                  <circle class="fg" cx="24" cy="24" r="20" pathLength="1" />
+                </svg>
+                <span class="dot" aria-hidden="true"
+                  ><span class="core"></span
+                ></span>
+                <span id="bakeLabel">Podržať na upečenie</span>
+              </button>
+              <p class="sr" id="bakeStatus" aria-live="polite"></p>
+              <ul class="facts">
+                <li style="--i: 0">
+                  <b>Raňajky</b><span>Raňajkové menu podávame do 10:00.</span>
+                </li>
+                <li style="--i: 1">
+                  <b>Donáška</b
+                  ><span>Po až Ne 9:00 až 20:30, Čadca a široké okolie.</span>
+                </li>
+                <li style="--i: 2">
+                  <b>Terasa</b
+                  ><span>Letná terasa pri reštaurácii, otvorená do 22:00.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="interior" id="interier" aria-labelledby="int-h">
+          <div class="wrap">
+            <div class="interior-head reveal">
+              <div>
+                <p class="label">U nás</p>
+                <h2 class="h" id="int-h" style="margin-bottom: 0">
+                  Dreva, svetla a stoly pri okne.
+                </h2>
+              </div>
+              <p class="lede" style="margin: 0">
+                Pri bare so spílenými kmeňmi, pri stole alebo v lete na terase.
+              </p>
+            </div>
+            <div class="collage reveal">
+              <figure class="c1">
+                <img
+                  src="assets/img/galeria-06.webp"
+                  width="1200"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Bar s obložením z drevených kotúčov a tabuľou so ceruzkovou kresbou"
+                />
+                <figcaption>Bar</figcaption>
+              </figure>
+              <figure class="c2">
+                <img
+                  src="assets/img/interier-vanessa.webp"
+                  width="1200"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Jedáleň s bielymi stoličkami, stolmi a tabuľou na stene"
+                />
+                <figcaption>Jedáleň</figcaption>
+              </figure>
+              <figure class="c3">
+                <img
+                  src="assets/img/galeria-01.webp"
+                  width="1200"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Stoly s červenými stoličkami pri veľkých oknách"
+                />
+                <figcaption>Pri okne</figcaption>
+              </figure>
+              <figure class="c4">
+                <img
+                  src="assets/img/letna-terasa.webp"
+                  width="1600"
+                  height="1070"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Zastrešená letná terasa pizzerie Vanessa so zelenou strechou"
+                />
+                <figcaption>Letná terasa</figcaption>
+              </figure>
+            </div>
+          </div>
+        </section>
+
+        <section class="daily" id="denne-menu" aria-labelledby="dm-h">
+          <div class="wrap reveal">
+            <div class="board">
+              <div class="l">
+                <p class="label" style="color: #9fd27a">Obedy Po až Pia</p>
+                <h2 class="h" id="dm-h">Denné menu</h2>
+                <ul>
+                  <li>Polievka dňa</li>
+                  <li>Tri druhy hlavného jedla na výber</li>
+                  <li>Chutný zákusok</li>
+                </ul>
+              </div>
+              <div class="r">
+                <p class="time">11:00 až 14:00</p>
+                <p>
+                  Každý pracovný deň iná polievka a tri jedlá. Aktuálne menu vám
+                  radi povieme telefonicky na
+                  <a href="tel:+421904150000">0904 150 000</a>.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="contact" id="kontakt" aria-labelledby="k-h">
+          <div class="wrap">
+            <div class="reveal">
+              <p class="label">Objednávky a donáška</p>
+              <h2 class="h" id="k-h">Zavolajte, my urobíme zvyšok.</h2>
+              <a class="phone" href="tel:+421904150000">0904 150 000</a>
+              <dl class="info">
+                <div>
+                  <dt>Adresa</dt>
+                  <dd>
+                    CAFFE pizzeria Vanessa<br />Moyzesova 53, 022 01 Čadca<br />v
+                    priestoroch supermarketu Tempo
+                  </dd>
+                </div>
+                <div>
+                  <dt>Pizzeria</dt>
+                  <dd>Každý deň 8:00 až 20:00</dd>
+                </div>
+                <div>
+                  <dt>Donáška</dt>
+                  <dd>Každý deň 9:00 až 20:30, Čadca a široké okolie</dd>
+                </div>
+                <div>
+                  <dt>Hodnotenie</dt>
+                  <dd>4,5 na Bistro.sk z viac než 1 700 recenzií</dd>
+                </div>
+              </dl>
+              <div
+                class="band-actions"
+                style="
+                  display: flex;
+                  flex-wrap: wrap;
+                  gap: 12px;
+                  margin-top: 28px;
+                "
+              >
+                <a class="btn btn-primary" href="tel:+421904150000">Zavolať</a>
+                <a
+                  class="btn btn-ghost"
+                  href="https://www.google.com/maps/search/?api=1&amp;query=Moyzesova+53+%C4%8Cadca"
+                  rel="noopener"
+                  >Otvoriť v Google Mapách</a
+                >
+              </div>
+            </div>
+            <div class="slicewrap reveal" id="sliceWrap" aria-hidden="true">
+              <img
+                class="slicepizza"
+                src="assets/img/pizza-quattro-formaggi.webp"
+                width="720"
+                height="720"
+                loading="lazy"
+                decoding="async"
+                alt=""
+              />
+              <svg class="slice" viewBox="-110 -110 220 220">
+                <circle class="crust" r="100" pathLength="1" />
+                <circle r="84" pathLength="1" />
+                <line x1="0" y1="-100" x2="0" y2="100" pathLength="1" />
+                <line x1="-100" y1="0" x2="100" y2="0" pathLength="1" />
+                <line
+                  x1="-70.7"
+                  y1="-70.7"
+                  x2="70.7"
+                  y2="70.7"
+                  pathLength="1"
+                />
+                <line
+                  x1="70.7"
+                  y1="-70.7"
+                  x2="-70.7"
+                  y2="70.7"
+                  pathLength="1"
+                />
+              </svg>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <p>
+          © 2001 až 2026 CAFFE pizzeria Vanessa · Prevádzkovateľ: Zdenko Šutý
+        </p>
+        <p>
+          Moyzesova 53, 022 01 Čadca ·
+          <a href="tel:+421904150000">0904 150 000</a>
+        </p>
+        <p class="ai">
+          Úvodné video je ilustračné a vytvorené pomocou AI. Fotografie jedál a
+          interiéru sú skutočné.
+        </p>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

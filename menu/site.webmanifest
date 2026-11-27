@@ -1,0 +1,14 @@
+{
+  "name": "CAFFE pizzeria Vanessa",
+  "short_name": "Vanessa",
+  "description": "Pizza a reštaurácia v Čadci, v priestoroch supermarketu Tempo.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FBF8F3",
+  "theme_color": "#FBF8F3",
+  "lang": "sk",
+  "icons": [
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

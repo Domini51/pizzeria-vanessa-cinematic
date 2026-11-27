@@ -1,0 +1,603 @@
+<!doctype html>
+<html lang="sk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CAFFE pizzeria Vanessa — pizza a reštaurácia v Čadci</title>
+    <meta
+      name="description"
+      content="CAFFE pizzeria Vanessa, Moyzesova 53, Čadca — v priestoroch supermarketu Tempo. Pizza, cestoviny a denné menu z čerstvých surovín. Otvorené každý deň 8:00 – 20:00, donáška domov na 0904 150 000."
+    />
+    <link rel="canonical" href="https://www.pizzavanessa.sk/" />
+    <meta name="theme-color" content="#17120e" />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="CAFFE pizzeria Vanessa" />
+    <meta property="og:locale" content="sk_SK" />
+    <meta
+      property="og:title"
+      content="CAFFE pizzeria Vanessa — pizza a reštaurácia v Čadci"
+    />
+    <meta
+      property="og:description"
+      content="CAFFE pizzeria Vanessa, Moyzesova 53, Čadca — v priestoroch supermarketu Tempo. Pizza, cestoviny a denné menu z čerstvých surovín. Otvorené každý deň 8:00 – 20:00, donáška domov na 0904 150 000."
+    />
+    <meta property="og:url" content="https://www.pizzavanessa.sk/" />
+    <meta
+      property="og:image"
+      content="https://www.pizzavanessa.sk/og-image.jpg"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
+    <link
+      rel="preload"
+      href="fonts/fraunces-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="images/pizza-margherita.webp"
+      fetchpriority="high"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "CAFFE pizzeria Vanessa",
+        "description": "CAFFE pizzeria Vanessa, Moyzesova 53, Čadca — v priestoroch supermarketu Tempo. Pizza, cestoviny a denné menu z čerstvých surovín. Otvorené každý deň 8:00 – 20:00, donáška domov na 0904 150 000.",
+        "url": "https://www.pizzavanessa.sk/",
+        "telephone": "+421904150000",
+        "image": ["https://www.pizzavanessa.sk/og-image.jpg"],
+        "servesCuisine": ["Pizza", "Talianska kuchyňa", "Cestoviny"],
+        "priceRange": "€€",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Moyzesova 53",
+          "postalCode": "022 01",
+          "addressLocality": "Čadca",
+          "addressRegion": "Žilinský kraj",
+          "addressCountry": "SK"
+        },
+        "sameAs": ["https://www.facebook.com/pizzavanessa/"],
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "08:00",
+            "closes": "20:00"
+          }
+        ],
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 49.43956,
+          "longitude": 18.78815
+        },
+        "hasMap": "https://www.google.com/maps/search/?api=1&query=Pizzeria+Vanessa%2C+Moyzesova+53%2C+022+01+%C4%8Cadca",
+        "currenciesAccepted": "EUR",
+        "foundingDate": "2001-12"
+      }
+    </script>
+  </head>
+  <body>
+    <!-- TOP INFO BAR -->
+    <div class="topbar">
+      <span class="hours">Každý deň od 8:00 do 20:00</span>
+      <span>☎ <a href="tel:+421904150000">0904 150 000</a></span>
+    </div>
+
+    <!-- HEADER -->
+    <header id="header">
+      <nav>
+        <a class="logo" onclick="showSection('domov')">
+          <svg
+            class="logo-svg"
+            viewBox="0 0 210 78"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-label="CAFFE pizzeria Vanessa"
+          >
+            <text
+              x="4"
+              y="22"
+              font-family="system-ui, -apple-system, Helvetica, Arial, sans-serif"
+              font-size="14"
+              font-weight="700"
+              fill="#e0553a"
+              letter-spacing="4.5"
+            >
+              CAFFE
+            </text>
+            <text
+              x="78"
+              y="22"
+              font-family="system-ui, -apple-system, Helvetica, Arial, sans-serif"
+              font-size="11.5"
+              font-weight="500"
+              fill="#bdb09c"
+              letter-spacing="3"
+            >
+              PIZZERIA
+            </text>
+            <line
+              x1="4"
+              y1="31"
+              x2="152"
+              y2="31"
+              stroke="rgba(243,236,224,.3)"
+              stroke-width="1"
+            />
+            <text
+              x="2"
+              y="64"
+              font-family="Georgia, serif"
+              font-size="34"
+              font-style="italic"
+              fill="#9cc277"
+              letter-spacing="0.5"
+            >
+              Vanessa
+            </text>
+          </svg>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle">&#9776;</button>
+
+        <ul class="nav-menu" id="navMenu">
+          <li data-sec="domov">
+            <a onclick="showSection('domov')">Pizza Vanessa</a>
+          </li>
+          <li class="has-dropdown" data-sec="menu">
+            <span class="navlink" id="menuParent"
+              >Menu <span class="caret">&#9660;</span></span
+            >
+            <ul class="dropdown">
+              <li><a onclick="showSection('jedalny')">Jedálny lístok</a></li>
+              <li><a onclick="showSection('napoje')">Nápojový lístok</a></li>
+              <li><a onclick="showSection('denne')">Denné menu</a></li>
+            </ul>
+          </li>
+          <li data-sec="donaska">
+            <a onclick="showSection('donaska')">Donáška domov</a>
+          </li>
+          <li data-sec="galeria">
+            <a onclick="showSection('galeria')">Galéria</a>
+          </li>
+          <li data-sec="kontakt">
+            <a onclick="showSection('kontakt')">Kontakt</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- ============ DOMOV ============ -->
+    <section class="page-section active" id="sec-domov">
+      <div class="hero">
+        <div class="hero-inner">
+          <div>
+            <div class="hero-eyebrow">Čadca · Tempo · od roku 2001</div>
+            <h1 class="hero-title">Pizzeria<span class="l2">Vanessa</span></h1>
+            <p class="hero-lede">
+              Rodinná pizzeria v Čadci od roku 2001. Pizza, cestoviny aj denné
+              menu cez týždeň — u nás pri stole alebo dovezené až domov.
+            </p>
+            <div class="hero-facts">
+              <div><span>Otvorené</span>Po – Ne · 8:00 – 20:00</div>
+              <div>
+                <span>Objednávky</span><a href="tel:0904150000">0904 150 000</a>
+              </div>
+            </div>
+          </div>
+          <div class="hero-shot">
+            <div class="disc"></div>
+            <img
+              src="images/pizza-margherita.webp"
+              alt="Pizza Margherita"
+              width="360"
+              height="360"
+              decoding="async"
+              fetchpriority="high"
+            />
+          </div>
+        </div>
+      </div>
+
+      <div class="about-band" id="aboutBand">
+        <div class="in">
+          <div>
+            <h2>
+              Pizza s chuťou <span class="accent">Talianska</span>,<br />pečená
+              v Čadci
+            </h2>
+            <p>
+              Nájdete nás v Čadci v priestoroch supermarketu Tempo, kde od
+              decembra 2001 robíme tú najlepšiu pizzu a jedlá pre každého z vás.
+            </p>
+            <p>
+              Ponúkame širokú ponuku jedál a nápojov z čerstvých surovín, ktoré
+              si môžete vychutnať priamo u nás, alebo vám ich radi dovezieme až
+              domov.
+            </p>
+            <div style="margin-top: 1.8rem">
+              <button class="btn-ink" onclick="showSection('jedalny')">
+                Pozrieť jedálny lístok
+              </button>
+            </div>
+          </div>
+          <img
+            class="photo"
+            src="images/interier-vanessa.webp"
+            alt="Interiér CAFFE pizzeria Vanessa v Čadci"
+            width="1200"
+            height="800"
+            decoding="async"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ JEDALNY LISTOK ============ -->
+    <section class="page-section" id="sec-jedalny">
+      <div class="sec-tex2"></div>
+      <div class="section-header">
+        <span class="eyebrow">Naša ponuka</span>
+        <h2>Jedálny <span class="accent">lístok</span></h2>
+        <p>Naše tipy s fotkami aj kompletná ponuka 187 jedál</p>
+        <span class="orn"><i></i><b></b><i></i></span>
+      </div>
+      <div class="pick-head">
+        <span class="eyebrow">Naše tipy</span>
+        <h3>Odporúčame</h3>
+      </div>
+      <div class="menu-container" id="menuContainer"></div>
+      <div class="section-header" id="fullMenuHead">
+        <span class="eyebrow">Kompletná ponuka</span>
+        <h2>Celý jedálny <span class="accent">lístok</span></h2>
+        <p>Všetky jedlá, hmotnosti, zloženie aj alergény</p>
+        <span class="orn"><i></i><b></b><i></i></span>
+      </div>
+      <div class="fullmenu" id="fullMenu"></div>
+      <p class="fm-note">
+        <strong>Veg</strong> — bezmäsité jedlo &nbsp;·&nbsp;
+        <strong>New</strong> — novinka v ponuke<br />
+        Kódy alergénov: 1 obilniny obsahujúce lepok · 3 vajcia · 4 ryby · 5
+        arašidy · 6 sója · 7 mlieko · 8 orechy · 9 zeler · 10 horčica · 11 sezam
+        · 12 oxid siričitý a siričitany<br />
+        Raňajkové menu podávame do 10:00. Ceny sú uvedené v eurách vrátane DPH.
+      </p>
+    </section>
+
+    <!-- ============ NAPOJOVY LISTOK ============ -->
+    <section class="page-section" id="sec-napoje">
+      <div class="section-header">
+        <span class="eyebrow">Bar</span>
+        <h2>Nápojový <span class="accent">lístok</span></h2>
+        <p>Osviežte sa u nás</p>
+        <span class="orn"><i></i><b></b><i></i></span>
+      </div>
+      <div class="drinks-wrap" id="drinksWrap"></div>
+    </section>
+
+    <!-- ============ DENNE MENU ============ -->
+    <section class="page-section" id="sec-denne">
+      <div class="section-header">
+        <span class="eyebrow">Obedy Po – Pia</span>
+        <h2>Denné <span class="accent">menu</span></h2>
+        <p>Čerstvé jedlá každý pracovný deň</p>
+        <span class="orn"><i></i><b></b><i></i></span>
+      </div>
+      <div class="info-block">
+        <p>
+          Denné menu podávame
+          <strong>každý pracovný deň od 11:00 do 14:00</strong>. Každý deň pre
+          vás pripravujeme iný druh polievky, tri druhy hlavného jedla a chutný
+          zákusok.
+        </p>
+        <span class="daily-time">Po – Pia · 11:00 – 14:00</span>
+        <div class="daily-card">
+          <h4>Čo nájdete v dennom menu</h4>
+          <ul>
+            <li><span class="dot">●</span> Polievka dňa</li>
+            <li>
+              <span class="dot">●</span> Tri druhy hlavného jedla na výber
+            </li>
+            <li><span class="dot">●</span> Chutný zákusok</li>
+          </ul>
+        </div>
+        <p style="margin-top: 2rem">
+          Aktuálne denné menu vám radi povieme telefonicky na
+          <a
+            href="tel:+421904150000"
+            style="color: var(--red); font-weight: 600; text-decoration: none"
+            >0904 150 000</a
+          >.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ DONASKA ============ -->
+    <section class="page-section" id="sec-donaska">
+      <div class="section-header">
+        <span class="eyebrow">Rozvoz</span>
+        <h2>Donáška <span class="accent">domov</span></h2>
+        <p>Vaše obľúbené jedlo privezieme až k vám</p>
+        <span class="orn"><i></i><b></b><i></i></span>
+      </div>
+
+      <div class="donaska-main">
+        <div class="donaska-photo">
+          <img
+            src="images/rozvozne-auto-caffe-pizzeria-vanessa.webp"
+            alt="Rozvozné auto CAFFE pizzeria Vanessa"
+            width="1096"
+            height="536"
+            decoding="async"
+            loading="lazy"
+          />
+        </div>
+        <div class="donaska-text">
+          <h3>Rozvoz po Čadci aj okolí</h3>
+          <p>
+            Rozvoz jedál zabezpečujeme v Čadci, ale i v širokom okolí, počas
+            celého týždňa. Objednajte si pohodlne telefonicky a my sa postaráme
+            o zvyšok.
+          </p>
+          <div class="donaska-facts">
+            <div class="fact">
+              <span class="ico">🕒</span
+              ><span><strong>Pondelok – Nedeľa</strong>9:00 – 20:30 hod.</span>
+            </div>
+            <div class="fact">
+              <span class="ico">📍</span
+              ><span><strong>Kam vozíme</strong>Čadca a široké okolie</span>
+            </div>
+          </div>
+          <a class="big-call" href="tel:+421904150000">☎ 0904 150 000</a>
+          <a
+            class="bistro-btn"
+            href="https://www.bistro.sk/restauracia/caffe-pizzeria-vanessa"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Objednať cez Bistro.sk →</a
+          >
+          <p class="bistro-note">
+            ★ 4,5 na Bistro.sk z viac než 1 700 recenzií
+          </p>
+        </div>
+      </div>
+
+      <div class="donaska-steps">
+        <div class="step-card">
+          <div class="num">1</div>
+          <h4>Zavolajte</h4>
+          <p>Zavolajte nám a objednajte si z nášho menu.</p>
+        </div>
+        <div class="step-card">
+          <div class="num">2</div>
+          <h4>Pripravíme</h4>
+          <p>Jedlo pripravíme čerstvé z kvalitných surovín.</p>
+        </div>
+        <div class="step-card">
+          <div class="num">3</div>
+          <h4>Dovezieme</h4>
+          <p>Doručíme vám ho horúce až domov.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALERIA ============ -->
+    <section class="page-section" id="sec-galeria">
+      <div class="section-header">
+        <span class="eyebrow">U nás</span>
+        <h2>Foto<span class="accent">galéria</span></h2>
+        <p>Pozrite sa, ako to u nás vyzerá</p>
+        <span class="orn"><i></i><b></b><i></i></span>
+      </div>
+      <div class="gallery-grid" id="galleryGrid"></div>
+      <div class="terasa">
+        <div class="in">
+          <img
+            class="terasa-photo"
+            src="images/letna-terasa.webp"
+            alt="Letná terasa CAFFE pizzeria Vanessa v Čadci"
+            width="1600"
+            height="1070"
+            loading="lazy"
+            decoding="async"
+          />
+          <div>
+            <span class="eyebrow">Leto u nás</span>
+            <h2>Letná <span class="accent">terasa</span></h2>
+            <p>
+              V tesnej blízkosti reštaurácie prevádzkujeme letnú terasu, kde sa
+              môžete občerstviť. Príďte si užiť letnú pohodu.
+            </p>
+            <div class="terasa-facts">
+              <div class="f">
+                <span class="k">Otvorené</span><strong>do 22:00</strong>
+              </div>
+              <div class="f">
+                <span class="k">Objednávky na jedlo</span
+                ><strong>do 20:30</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="video-card">
+        <a
+          href="https://www.youtube.com/watch?v=JawgZt4374M"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img
+            src="images/galeria-10.webp"
+            alt="Video z pizzerie Vanessa"
+            loading="lazy"
+            decoding="async"
+          />
+          <span class="shade"></span>
+          <span class="play">▶</span>
+          <span class="vt"
+            ><strong>Video z našej pizzerie</strong
+            ><span>Prehrať na YouTube</span></span
+          >
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ KONTAKT ============ -->
+    <section class="page-section" id="sec-kontakt">
+      <div class="section-header">
+        <span class="eyebrow">Nájdete nás</span>
+        <h2>Kon<span class="accent">takt</span></h2>
+        <p>Tešíme sa na vašu návštevu</p>
+        <span class="orn"><i></i><b></b><i></i></span>
+      </div>
+      <div class="contact-wrap">
+        <div class="contact-card">
+          <h3>Kde nás nájdete</h3>
+          <div class="contact-line">
+            <span class="ico">📍</span
+            ><span class="txt"
+              ><strong>CAFFE pizzeria Vanessa</strong>Moyzesova 53, 022 01
+              Čadca<br />v priestoroch supermarketu Tempo</span
+            >
+          </div>
+          <div class="contact-line">
+            <span class="ico">🕒</span
+            ><span class="txt"
+              ><strong>Otváracie hodiny</strong>Každý deň 8:00 – 20:00</span
+            >
+          </div>
+          <div class="contact-line">
+            <span class="ico">🚗</span
+            ><span class="txt"
+              ><strong>Donáška</strong>Po – Ne 9:00 – 20:30</span
+            >
+          </div>
+          <div class="contact-line">
+            <span class="ico">☎</span
+            ><span class="txt"
+              ><strong>Telefón</strong
+              ><a href="tel:+421904150000">0904 150 000</a></span
+            >
+          </div>
+          <div class="contact-line">
+            <span class="ico">📘</span
+            ><span class="txt"
+              ><strong>Facebook</strong
+              ><a
+                href="https://www.facebook.com/pizzavanessa/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Sledujte naše novinky</a
+              ></span
+            >
+          </div>
+          <div class="contact-line">
+            <span class="ico">🗺️</span
+            ><span class="txt"
+              ><strong>Navigácia</strong
+              ><a
+                href="https://www.google.com/maps/search/?api=1&query=Pizzeria+Vanessa%2C+Moyzesova+53%2C+022+01+%C4%8Cadca"
+                target="_blank"
+                >Otvoriť v Google Mapách</a
+              ></span
+            >
+          </div>
+        </div>
+        <a
+          class="map-card"
+          href="https://www.google.com/maps/search/?api=1&amp;query=Pizzeria+Vanessa%2C+Moyzesova+53%2C+022+01+%C4%8Cadca"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img
+            src="images/mapa-vanessa.webp"
+            alt="Mapa — CAFFE pizzeria Vanessa, Moyzesova 53, Čadca"
+            width="1120"
+            height="620"
+            loading="lazy"
+            decoding="async"
+          />
+          <span class="map-cap"
+            ><strong>Moyzesova 53, 022 01 Čadca</strong
+            ><span>Otvoriť v Google Mapách →</span></span
+          >
+        </a>
+        <p class="map-attr">Mapové podklady © prispievatelia OpenStreetMap</p>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="foot-top">
+        <div class="foot-brand">
+          <div class="fname">CAFFE pizzeria <em>Vanessa</em></div>
+          <p>
+            Rodinná pizzeria v Čadci, v priestoroch supermarketu Tempo na
+            Moyzesovej 53. Pečieme od decembra 2001.
+          </p>
+        </div>
+        <div class="foot-col">
+          <h4>Otváracie hodiny</h4>
+          <p>Pizzeria&nbsp;· Po – Ne · 8:00 – 20:00</p>
+          <p>Donáška&nbsp;· Po – Ne · 9:00 – 20:30</p>
+          <p>Denné menu&nbsp;· Po – Pia · 11:00 – 14:00</p>
+        </div>
+        <div class="foot-col">
+          <h4>Kontakt</h4>
+          <a href="tel:0904150000">0904 150 000</a>
+          <p>Moyzesova 53, 022 01 Čadca</p>
+          <a
+            class="fb"
+            href="https://www.facebook.com/pizzavanessa/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Facebook</a
+          >
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <div class="in">
+          <span
+            >© 2001–2026 CAFFE pizzeria Vanessa · Prevádzkovateľ: Zdenko
+            Šutý</span
+          >
+          <span>Varené s ❤️ v Čadci</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- LIGHTBOX -->
+    <div class="modal" id="lightbox">
+      <span class="lb-close" onclick="closeLightbox()">&times;</span>
+      <img
+        id="lightboxImg"
+        class="lb-img"
+        alt="Interiér CAFFE pizzeria Vanessa"
+        decoding="async"
+      />
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
